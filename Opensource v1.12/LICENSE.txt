@@ -16,11 +16,11 @@ For the v1.12 source code only (excluding icon.png), you are free to use, copy, 
 
 3. Conditions
 
-• Attribution: You must give clear credit to "MagmaMinesTeam" or "Beyoneer IDE" on the platform, website, or repository where you host, share, or distribute this software or any derivative works.
+• Attribution: You must give clear credit to "The MagmaMinesTeam Company " or "The Beyoneer XYZ" on the platform, website, or repository where you host, share, or distribute this software or any derivative works.
 
 4. Third-Party External Libraries
 
-editor.html loads external open-source libraries via CDN (including CodeMirror, Remix Icon, JSZip, FileSaver.js, and Marked). These libraries are governed by their own respective open-source licenses (such as MIT and Apache 2.0) and are not owned by MagmaMinesTeam.
+editor.html loads external open-source libraries via CDN (including CodeMirror, Remix Icon, JSZip, FileSaver.js, and Marked). These libraries are governed by their own respective open-source licenses (such as MIT and Apache 2.0) and are not owned by The Beyoneer XYZ.
 
 5. Disclaimer
 
