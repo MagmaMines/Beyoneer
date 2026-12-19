@@ -4,7 +4,7 @@ Software License Agreement — Beyoneer IDE (v1.12)
 1. Scope of Open-Source Release
 
 This folder contains the open-source release of Beyoneer IDE v1.12 (editor.html).
-• Proprietary Versions: Versions 1.13, 1.14, and 1.15 are proprietary and are not open-source.
+• Proprietary Versions: Versions below 1.12 ans above like 1.13, 1.14, and 1.15+...  are proprietary and are not open-source.
 • Proprietary Assets: Branding assets, specifically icon.png, remain the exclusive property of MagmaMinesTeam and are not covered by this open-source license. You may not redistribute or use icon.png in derivative works without explicit permission.
 
 2. Permissions (v1.12 Code Only)
