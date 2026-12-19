@@ -1,0 +1,27 @@
+Software License Agreement — Beyoneer IDE (v1.12)
+
+
+1. Scope of Open-Source Release
+
+This folder contains the open-source release of Beyoneer IDE v1.12 (editor.html).
+• Proprietary Versions: Versions 1.13, 1.14, and 1.15 are proprietary and are not open-source.
+• Proprietary Assets: Branding assets, specifically icon.png, remain the exclusive property of MagmaMinesTeam and are not covered by this open-source license. You may not redistribute or use icon.png in derivative works without explicit permission.
+
+2. Permissions (v1.12 Code Only)
+
+For the v1.12 source code only (excluding icon.png), you are free to use, copy, modify, merge, publish, and distribute the software for:
+• Commercial use
+• Modification
+• Private use
+
+3. Conditions
+
+• Attribution: You must give clear credit to "MagmaMinesTeam" or "Beyoneer IDE" on the platform, website, or repository where you host, share, or distribute this software or any derivative works.
+
+4. Third-Party External Libraries
+
+editor.html loads external open-source libraries via CDN (including CodeMirror, Remix Icon, JSZip, FileSaver.js, and Marked). These libraries are governed by their own respective open-source licenses (such as MIT and Apache 2.0) and are not owned by MagmaMinesTeam.
+
+5. Disclaimer
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THIS SOFTWARE.
