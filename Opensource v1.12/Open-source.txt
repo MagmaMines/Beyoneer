@@ -1,9 +1,22 @@
-In this folder you'll get "v1.12" opensourced.
-Versions 1.13,1.14,.1
-15 are "not" opensourced.
----
+Software License Agreement FOR v1.12
 
-You can use this version for commerical use, modification and private use.
 
-you just need to give credit to "MagmaMinesTeam or Beyoneer IDE" on the platform where you sharing it.
+Scope of Open Source Release
 
+This folder contains the open-source release for v1.12.
+Note: Versions 1.13+ and below 1.12 are proprietary and are not open-source.
+
+Permissions
+
+For v1.12 only, you are free to use, copy, modify, merge, publish, and distribute this software for:
+• Commercial use
+• Modification
+• Private use
+
+Conditions
+
+• Attribution: You must give appropriate credit to "MagmaMinesTeam" or "Beyoneer IDE" on the platform or repository where you share, host, or distribute this software or any derivative works.
+
+Disclaimer
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND Non infringement. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THIS SOFTWARE.
